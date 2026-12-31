@@ -1,26 +1,5 @@
-{
-  "name": "Hermes",
-  "identifier": "one.stephans.hermes.source",
-  "subtitle": "Jonas' Hermes",
-  "iconURL": "https://raw.githubusercontent.com/minispinner/hermes-ios-dist/main/icon.png",
-  "apps": [{
-    "name": "Hermes",
-    "bundleIdentifier": "one.stephans.hermes",
-    "developerName": "Jonas",
-    "localizedDescription": "Hermes / Jarvis als App.",
-    "iconURL": "https://raw.githubusercontent.com/minispinner/hermes-ios-dist/main/icon.png",
-    "versions": [{
-      "version": "1.0",
-      "buildVersion": "1",
-      "date": "2026-12-31T23:47:01Z",
-      "size": 216132,
-      "downloadURL": "https://github.com/minispinner/hermes-ios-dist/releases/download/build-1/Hermes.ipa",
-      "minOSVersion": "16.0"
-    }],
-    "version": "1.0",
-    "versionDate": "2026-12-31T23:47:01Z",
-    "downloadURL": "https://github.com/minispinner/hermes-ios-dist/releases/download/build-1/Hermes.ipa",
-    "size": 216132
-  }],
-  "news": []
-}
+{"name":"Hermes","identifier":"one.stephans.hermes.source","subtitle":"Jonas' Hermes","iconURL":"https://raw.githubusercontent.com/minispinner/hermes-ios-dist/main/icon.png",
+ "apps":[{"name":"Hermes","bundleIdentifier":"one.stephans.hermes","developerName":"Jonas",
+  "localizedDescription":"Hermes / Jarvis als App.","iconURL":"https://raw.githubusercontent.com/minispinner/hermes-ios-dist/main/icon.png",
+  "versions":[{"version":"1.0","buildVersion":"3","date":"2026-12-31T23:52:14Z","size":216132,"downloadURL":"https://raw.githubusercontent.com/minispinner/hermes-ios-dist/main/ipa/Hermes-3.ipa","minOSVersion":"16.0"}],
+  "version":"1.0","versionDate":"2026-12-31T23:52:14Z","downloadURL":"https://raw.githubusercontent.com/minispinner/hermes-ios-dist/main/ipa/Hermes-3.ipa","size":216132}],"news":[]}
