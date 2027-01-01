@@ -1,5 +1,5 @@
-{"name":"Hermes","identifier":"one.stephans.hermes.source","subtitle":"Jonas' Hermes","iconURL":"https://raw.githubusercontent.com/minispinner/hermes-ios-dist/main/icon.png",
- "apps":[{"name":"Hermes","bundleIdentifier":"one.stephans.hermes","developerName":"Jonas",
-  "localizedDescription":"Hermes / Jarvis als App.","iconURL":"https://raw.githubusercontent.com/minispinner/hermes-ios-dist/main/icon.png",
-  "versions":[{"version":"1.0","buildVersion":"3","date":"2026-12-31T23:52:14Z","size":216132,"downloadURL":"https://raw.githubusercontent.com/minispinner/hermes-ios-dist/main/ipa/Hermes-3.ipa","minOSVersion":"16.0"}],
-  "version":"1.0","versionDate":"2026-12-31T23:52:14Z","downloadURL":"https://raw.githubusercontent.com/minispinner/hermes-ios-dist/main/ipa/Hermes-3.ipa","size":216132}],"news":[]}
+{"name":"Hermes","identifier":"one.stephans.hermes.source","subtitle":"NOOP + Hermes","iconURL":"https://raw.githubusercontent.com/minispinner/hermes-ios-dist/main/icon.png",
+ "apps":[{"name":"NOOP + Hermes","bundleIdentifier":"com.noopapp.noop","developerName":"Jonas",
+  "localizedDescription":"NOOP 12.0.0 mit Hermes-Tab (ersetzt Coach).","iconURL":"https://raw.githubusercontent.com/minispinner/hermes-ios-dist/main/icon.png",
+  "versions":[{"version":"12.0.0","buildVersion":"4","date":"2027-01-01T10:32:27Z","size":21945056,"downloadURL":"https://raw.githubusercontent.com/minispinner/hermes-ios-dist/main/ipa/Hermes-4.ipa","minOSVersion":"17.0"}],
+  "version":"12.0.0","versionDate":"2027-01-01T10:32:27Z","downloadURL":"https://raw.githubusercontent.com/minispinner/hermes-ios-dist/main/ipa/Hermes-4.ipa","size":21945056}],"news":[]}
