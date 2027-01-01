@@ -1,5 +1,5 @@
 {"name":"Hermes","identifier":"one.stephans.hermes.source","subtitle":"Hermes mit NOOP","iconURL":"https://raw.githubusercontent.com/minispinner/hermes-ios-dist/main/icon.png",
  "apps":[{"name":"Hermes","bundleIdentifier":"com.noopapp.noop","developerName":"Jonas",
   "localizedDescription":"Hermes mit NOOP 12.0.0 im Vitals-Tab, im Hermes-Design.","iconURL":"https://raw.githubusercontent.com/minispinner/hermes-ios-dist/main/icon.png",
-  "versions":[{"version":"12.0.0","buildVersion":"8","date":"2027-01-01T13:16:19Z","size":22225826,"downloadURL":"https://raw.githubusercontent.com/minispinner/hermes-ios-dist/main/ipa/Hermes-8.ipa","minOSVersion":"17.0"}],
-  "version":"12.0.0","versionDate":"2027-01-01T13:16:19Z","downloadURL":"https://raw.githubusercontent.com/minispinner/hermes-ios-dist/main/ipa/Hermes-8.ipa","size":22225826}],"news":[]}
+  "versions":[{"version":"12.0.0","buildVersion":"9","date":"2027-01-01T13:25:57Z","size":22232320,"downloadURL":"https://raw.githubusercontent.com/minispinner/hermes-ios-dist/main/ipa/Hermes-9.ipa","minOSVersion":"17.0"}],
+  "version":"12.0.0","versionDate":"2027-01-01T13:25:57Z","downloadURL":"https://raw.githubusercontent.com/minispinner/hermes-ios-dist/main/ipa/Hermes-9.ipa","size":22232320}],"news":[]}
